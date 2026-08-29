@@ -53,7 +53,7 @@
 |---|---|---|---|
 | 新增用户可见能力 | [协作能力需求](01-requirements-02-collaboration-requirements) | 细节层对应文档、[迭代计划](04-roadmap-03-iteration-plan)、[操作状态矩阵](04-roadmap-01-operation-states) | 产品 + 架构 |
 | 调整能力边界／不做清单 | [定位与边界](01-requirements-01-positioning-and-boundaries) | 所有引用该边界的下游文档 | 产品 + 架构 + 安全 |
-| 新增／调整插件能力 | [插件化架构](02-architecture-02-plugin-model) 能力矩阵 | [初始工程结构](04-roadmap-02-minimum-skeleton#431-初始工程结构) | 架构 |
+| 新增／调整插件能力 | [插件化架构](02-architecture-02-plugin-model) 能力矩阵 | [初始工程结构](04-roadmap-02-minimum-skeleton#433-初始工程结构) | 架构 |
 | 调整三层职责或凭证归属 | [三层总体架构](02-architecture-01-overall-architecture) | [安全与合规 §31](03-details-04-security-compliance#31-标识租户与会话隔离) | 架构 + 安全 |
 | 新增／修改错误码 | [错误码目录](03-details-06-contracts-and-conventions#46-错误码目录) | [操作状态矩阵](04-roadmap-01-operation-states) | 架构 |
 | 新增术语或品牌化 ID | [术语表](03-details-06-contracts-and-conventions#47-术语表) | 引用该术语的文档 | 架构 |
