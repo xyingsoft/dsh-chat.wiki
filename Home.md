@@ -73,6 +73,7 @@
 |---|---|
 | [文档维护规范](meta-documentation-workflow) | **文档先行**开发流程、变更类型与所需更新、评审检查清单 |
 | [原文档映射表](meta-source-mapping) | 原 `DESIGN.md` 全部 50 节到新结构的逐节映射，用于核对完整性 |
+| [实现记录](meta-implementation-log) | 外部依赖锁定、工程决策、文档缺口登记与开放决策的阶段影响 |
 
 ---
 
