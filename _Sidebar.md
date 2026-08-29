@@ -30,4 +30,5 @@
 - [原文档映射表](meta-source-mapping)
 - [实现记录](meta-implementation-log)
 - [骨架走查记录](meta-skeleton-walkthrough)
+- [P0-a 失败路径覆盖](meta-acceptance-coverage)
 - [DSH 装载验证](meta-dsh-integration-evidence)
